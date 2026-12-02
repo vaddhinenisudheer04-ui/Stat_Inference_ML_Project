@@ -1,0 +1,10 @@
+,0
+rows / customers,74688 / 42850
+overall claim rate (per policy-year),0.5918
+variance / mean of Y,2.985
+best model (test deviance),Gradient boosting
+Gini of best model,0.338
+GLM - boosting deviance (repeated splits),0.02391 ± 0.00770 (Nadeau-Bengio 95%)
+severity: atoms share / mixture K,24.7% / 6
+"S mean, Poisson vs NB",187739 vs 188198
+"S 99.5% quantile, Poisson vs NB",264085 vs 270557

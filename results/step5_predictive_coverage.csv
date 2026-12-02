@@ -1,0 +1,4 @@
+interval,coverage,se_MC,mean_width
+plug-in Poisson,0.8617,0.0034521458543925977,12.656
+"predictive, EB prior",0.7597,0.004272656199602303,18.5326
+"predictive, expert prior",0.968,0.0017600000000000007,18.0203

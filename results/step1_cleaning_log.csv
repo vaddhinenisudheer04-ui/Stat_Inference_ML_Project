@@ -1,0 +1,7 @@
+step,rows_before,rows_after,rows_removed,reason
+load,105555,105555,0,"raw file, 30 columns"
+exposure > 0,105555,90719,14836,"cancelled on or before the renewal date, or renewal after the window: no time at risk"
+renewal before 2018-07-01,90719,75364,15355,claim rate falls sharply for 2018 Q3-Q4 renewals (claims not yet reported)
+licence date <= renewal date,75364,75335,29,licence obtained after the renewal: date error
+drop agricultural vehicles,75335,74688,647,"Type_risk 4: very few rows, almost no claims, different risk"
+final table,74688,74688,0,analysis table
