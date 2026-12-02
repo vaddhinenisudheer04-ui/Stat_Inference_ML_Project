@@ -39,6 +39,7 @@ figures/                every figure of the report (created by the notebooks)
 results/                every table of the report as CSV (created by the notebooks)
 docs/                   data sheet and one-page model note
 report/                 report.md (source), build_report.py, report.pdf (final report)
+slides/                 Claims_Forecast_Defence.pptx (20-minute defence, speaker notes on every slide)
 ```
 
 ## How to rerun everything
