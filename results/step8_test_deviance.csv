@@ -1,0 +1,4 @@
+,test deviance
+GLM (no penalty),1.5942659918158373
+Ridge (CV),1.594560006159266
+Lasso (CV),1.594071822811598

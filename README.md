@@ -38,6 +38,7 @@ notebooks/              01 Part I (steps 1-5), 02 Part II (steps 6-9), 03 Part I
 figures/                every figure of the report (created by the notebooks)
 results/                every table of the report as CSV (created by the notebooks)
 docs/                   data sheet and one-page model note
+report/                 report.md (source), build_report.py, report.pdf (final report)
 ```
 
 ## How to rerun everything
@@ -64,7 +65,14 @@ repository and downloads the data automatically.
 - [Part III: steps 10-12](https://colab.research.google.com/github/vaddhinenisudheer04-ui/Stat_Inference_ML_Project/blob/main/notebooks/03_part3_ml_bridge.ipynb)
 
 Approximate run times on a laptop: Part I about 1 minute, Part II about 15 minutes,
-Part III about 15 minutes.
+Part III about 10 minutes (Colab is slower: allow about twice as long).
+
+**Report:** `report/report.pdf`. To rebuild it from `report/report.md` (needs Chrome or Edge):
+
+```bash
+pip install markdown
+python report/build_report.py
+```
 
 ## Monte Carlo protocol
 

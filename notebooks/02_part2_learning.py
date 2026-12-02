@@ -498,8 +498,10 @@ for t in terms:
     lr = 2 * (glm_p.llf - m_red.llf); df_ = int(glm_p.df_model - m_red.df_model)
     rows.append({"term": t, "df": df_, "LR": lr, "p (LR)": stats.chi2.sf(lr, df_)})
 lrt = pd.DataFrame(rows).set_index("term")
-lrt["Wald chi2"] = wald["statistic"].reindex(lrt.index).to_numpy()
-lrt["p (Wald)"] = wald["pvalue"].reindex(lrt.index).to_numpy()
+stat_col = "statistic" if "statistic" in wald.columns else "chi2"     # name differs across statsmodels versions
+p_col = "pvalue" if "pvalue" in wald.columns else "P>chi2"
+lrt["Wald chi2"] = wald[stat_col].reindex(lrt.index).to_numpy()
+lrt["p (Wald)"] = wald[p_col].reindex(lrt.index).to_numpy()
 print(lrt.round(4).to_string())
 lrt.to_csv(RES / "step9_block_tests.csv")
 
