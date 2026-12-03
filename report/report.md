@@ -1,7 +1,7 @@
 <div class="title">
 <h1>How many claims next year, what will they cost, and how sure are we?</h1>
 <p class="sub">Inference and Monte Carlo on a real motor-insurance portfolio</p>
-<p class="authors">Statistical Inference &amp; Machine Learning, EDC Paris Business School, MSc2 DSBA · Group: Sudheer Vaddhineni, [second member] · December 2026</p>
+<p class="authors">Statistical Inference &amp; Machine Learning, EDC Paris Business School, MSc2 DSBA · Group: Sudheer Vaddhineni, Vishnu Teja Kalasikam · December 2026</p>
 <p class="authors">Code, notebooks and results: <code>github.com/vaddhinenisudheer04-ui/Stat_Inference_ML_Project</code></p>
 </div>
 
