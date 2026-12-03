@@ -64,6 +64,8 @@ repository and downloads the data automatically.
 - [Part I: steps 1-5](https://colab.research.google.com/github/vaddhinenisudheer04-ui/Stat_Inference_ML_Project/blob/main/notebooks/01_part1_inference.ipynb)
 - [Part II: steps 6-9](https://colab.research.google.com/github/vaddhinenisudheer04-ui/Stat_Inference_ML_Project/blob/main/notebooks/02_part2_learning.ipynb)
 - [Part III: steps 10-12](https://colab.research.google.com/github/vaddhinenisudheer04-ui/Stat_Inference_ML_Project/blob/main/notebooks/03_part3_ml_bridge.ipynb)
+- [All three parts in one notebook](https://colab.research.google.com/github/vaddhinenisudheer04-ui/Stat_Inference_ML_Project/blob/main/notebooks/00_run_all.ipynb)
+  (`notebooks/00_run_all.ipynb`, generated from the three notebooks; about one hour in Colab)
 
 Approximate run times on a laptop: Part I about 1 minute, Part II about 15 minutes,
 Part III about 10 minutes (Colab is slower: allow about twice as long).
